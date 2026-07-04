@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/diagrams/cost-optimization.png" width="100%">
+  <img src="diagrams/cost-optimization.png" width="100%">
 </p>
 
 # Cost Optimization

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/diagrams/promotion-engine.png" width="100%">
+  <img src="diagrams/promotion-engine.png" width="100%">
 </p>
 
 

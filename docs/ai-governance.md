@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/diagrams/ai-gobernance.png" width="100%">
+  <img src="diagrams/ai-gobernance.png" width="100%">
 </p>
 
 # Operational AI Governance
