@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diagrams/knowledge-model.png" width="100%">
+  <img src="../assets/diagrams/knowledge/knowledge-model.png" width="100%">
 </p>
 
 

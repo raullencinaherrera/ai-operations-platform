@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diagrams/automation.png" width="100%">
+  <img src="../assets/diagrams/execution/automation.png" width="100%">
 </p>
 
 # Automation

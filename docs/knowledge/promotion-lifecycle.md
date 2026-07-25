@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="diagrams/promotion-engine.png" width="100%">
+  <img src="../assets/diagrams/knowledge/promotion-engine.png" width="100%">
 </p>
 
 
-# Promotion Engine
+# Knowledge Promotion Lifecycle
 
 ## Overview
 

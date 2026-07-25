@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diagrams/event-lifecycle.png" width="100%">
+  <img src="../assets/diagrams/lifecycle/event-lifecycle.png" width="100%">
 </p>
 
 

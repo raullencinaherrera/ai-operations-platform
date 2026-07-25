@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diagrams/roadmap.png" width="100%">
+  <img src="../assets/diagrams/platform/roadmap.png" width="100%">
 </p>
 
 

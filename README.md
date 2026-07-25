@@ -1,239 +1,131 @@
 <p align="center">
-  <img src="docs/diagrams/platform-overview.png" width="100%">
+  <img src="docs/assets/diagrams/platform/platform-overview.png" width="100%">
 </p>
 
 # AI Operations Platform
 
-> Building an operational intelligence platform that learns from experience, reduces AI costs and transforms successful operational reasoning into deterministic automation.
+> A governed operational intelligence platform that combines reactive incident handling, predictive scenario detection, deterministic automation, operational knowledge, and AI-assisted reasoning.
 
----
+## Purpose
 
-## Why?
-
-Modern infrastructure is becoming increasingly autonomous.
-
-However, most AI-powered operations platforms still rely on expensive reasoning for problems they have already solved hundreds of times.
-
-Imagine asking an experienced engineer the same question every day.
-
-Eventually, the answer becomes instinctive.
-
-Humans develop reflexes.
-
-Why shouldn't AI?
-
-The purpose of this platform is not simply to apply AI to operations.
-
-It is to continuously transform expensive cognitive reasoning into reusable operational knowledge, and eventually into deterministic Operational Reflexes.
-
-As the platform learns, it should require **less AI**, not more.
-
----
-
-## The Vision
-
-The platform follows a simple philosophy.
+The objective is not to maximize AI usage. The objective is to use the cheapest reliable form of intelligence available and convert validated operational experience into reusable, auditable behavior.
 
 ```text
 Unknown Problem
-
-        │
-
-        ▼
-
-LLM Cognitive Reasoning
-
-        │
-
-        ▼
-
-Long-Term Memory
-
-        │
-
-Repeated Successful Outcomes
-
-        │
-
-        ▼
-
-Operational Reflex
-
-        │
-
-        ▼
-
-Deterministic Automation
+        ↓
+AI-Assisted Reasoning
+        ↓
+Validated Operational Experience
+        ↓
+Long-Term Memory and Causal Knowledge
+        ↓
+Operational Reflexes and Predictive Scenarios
+        ↓
+Safer, Faster and More Deterministic Operations
 ```
-
-Every solved problem should become cheaper to solve next time.
-
-Eventually, common operational incidents should no longer require an LLM at all.
-
----
 
 ## Platform Architecture
 
-The platform is composed of independent components, each responsible for a specific stage of the operational lifecycle.
-
 ```mermaid
 flowchart TD
-
-    %% Entry point
-    A[Infrastructure / Platform Events] --> B[AI Event Processor]
-
-    %% Event processing
-    B --> C[Normalize, validate and enrich event]
-    C --> D[AI Operations Engine]
-
-    %% Governance wrapper
-    G[Operational AI Governance] -. governs .-> D
-
-    %% Decision hierarchy
-    D --> R{Operational Reflex available?}
-
-    R -->|Yes| R1[Deterministic decision<br/>No LLM required]
-
-    R -->|No| M{Long-Term Memory match?}
-
-    M -->|Yes| M1[Candidate solution<br/>Confidence evaluation]
-
-    M -->|No| L[LLM Cognitive Layer<br/>Unknown problem reasoning]
-
-    %% Learning path
-    L --> LM[Store new operational experience<br/>in Long-Term Memory]
-    M1 --> P[Promotion Engine]
-    LM --> P
-
-    P --> T{Promotion threshold reached?}
-    T -->|Yes| OR[Create / update Operational Reflex]
-    T -->|No| KEEP[Keep as Long-Term Memory]
-
-    %% Execution planning
-    R1 --> EP[Execution Plan Generator]
-    M1 --> EP
-    L --> EP
-
-    EP --> X[Rundeck Execution Layer]
+    S[Operational Signals] --> E[Event Intake and Normalization]
+    E --> R[Reactive Engine]
+    E --> P[Predictive Engine]
+    R --> G[Governed Decision Layer]
+    P --> G
+    G --> EP[Execution Plan Generator]
+    EP --> X[External Orchestration Layer]
     X --> I[Infrastructure Action]
-
-    %% Results and learning
-    I --> RES[Execution Result]
-    RES --> P
-    RES --> O[Operational Intelligence Observability]
-
-    %% Observability
-    O -. measures .-> D
-    O -. tracks .-> P
-    O -. tracks .-> X
-
-    %% Final loop
-    OR -. future events use reflex .-> R
+    I --> F[Execution Feedback]
+    F --> K[Operational Knowledge and Learning]
+    K --> R
+    K --> P
+    R --> C[Analytics and Control Plane]
+    P --> C
+    F --> C
 ```
 
-Each component is developed as an independent repository.
+## Two Complementary Engines
 
-Together they form a complete AI Operations Platform.
+### Reactive Engine
 
----
+Resolves operational conditions that have already occurred through a hierarchy of:
+
+1. Operational Reflexes
+2. Long-Term Memory
+3. Context Retrieval
+4. AI-Assisted Reasoning, only when required
+
+### Predictive Engine
+
+Detects the early stages of validated causal scenarios through:
+
+1. Scenario Trigger Detection
+2. Investigation
+3. Scenario Evolution
+4. Impact Analysis
+5. Preventive Decision
+6. Recovery Target Generation
+7. Verification
+
+Both engines share governance, execution planning, operational knowledge, feedback, and observability.
 
 ## Repository Ecosystem
 
 | Repository | Responsibility |
-|------------|----------------|
-| **gpu-ai-ops-lab** | End-to-end laboratory demonstrating the complete platform. |
+|---|---|
+| **gpu-ai-ops-lab** | End-to-end laboratory and scenario simulation. |
 | **ai-event-processor** | Vendor-independent event normalization and enrichment. |
-| **ai-operations-engine** | Decision engine combining Operational Reflexes, Long-Term Memory and LLM reasoning. |
-| **execution-plan-generator** | Converts operational decisions into governed execution plans. |
-| **rundeck-execution-layer** | Executes approved workflows through Rundeck. |
-| **ai-operations-platform** | Architecture, philosophy and design documentation. |
+| **ai-operations-engine** | Reactive and predictive decision intelligence. |
+| **execution-plan-generator** | Converts governed decisions into technology-independent execution plans. |
+| **rundeck-execution-layer** | Executes approved workflows and returns structured results. |
+| **ai-operations-platform** | Platform architecture, principles, governance, and design documentation. |
 
----
+## Core Principles
 
-## Key Concepts
-
-Unlike traditional AIOps platforms, this architecture distinguishes three levels of operational intelligence.
-
-### Operational Reflexes
-
-Deterministic responses for highly validated operational situations.
-
-No AI reasoning required.
-
----
-
-### Long-Term Memory
-
-Historical operational knowledge that has not yet become deterministic.
-
-The platform learns from experience.
-
----
-
-### LLM Cognitive Layer
-
-Used only when operational knowledge is insufficient.
-
-AI performs reasoning only when necessary.
-
----
-
-## Governance
-
-Artificial Intelligence is never allowed to operate without boundaries.
-
-Operational decisions are governed through deterministic policies defining:
-
-- when AI may be used
-- what knowledge it may access
-- when human approval is required
-- how knowledge becomes trusted
-- when a solution becomes an Operational Reflex
-
----
-
-## Measuring Success
-
-The objective is **not** to maximize AI usage.
-
-Success is measured by metrics such as:
-
-- increasing Operational Reflex usage
-- decreasing LLM dependency
-- reducing inference cost
-- increasing successful knowledge promotion
-- reducing Mean Time To Resolution (MTTR)
-
-A mature platform should solve more problems with less AI.
-
----
+- Deterministic before probabilistic
+- AI only with approved context
+- Decision and execution are separated
+- Learning is based on real outcomes
+- Promotion requires governance and human validation
+- Predictive decisions require evidence and measurable recovery targets
+- Every decision and action must be auditable
 
 ## Documentation
 
-The architecture is documented in detail.
+Start with the [documentation index](docs/README.md).
 
-- Architecture
-- Decision Engine
-- Operational AI Governance
-- Event Flow
-- Observability
-- Philosophy
-- Roadmap
+Key documents:
 
-The repository also includes practical use cases demonstrating how identical operational events can follow different decision paths depending on the maturity of the platform's operational knowledge.
+- [Platform Architecture](docs/platform/architecture.md)
+- [Reactive Engine](docs/engines/reactive-engine.md)
+- [Predictive Engine](docs/engines/predictive-engine.md)
+- [Operational AI Governance](docs/governance/ai-governance.md)
+- [Knowledge Model](docs/knowledge/knowledge-model.md)
+- [Execution Plans](docs/execution/execution-plans.md)
+- [Operational Intelligence Observability](docs/observability/operational-intelligence.md)
+- [Roadmap](docs/platform/roadmap.md)
 
----
+## Repository Structure
+
+```text
+.
+├── README.md
+└── docs/
+    ├── README.md
+    ├── platform/
+    ├── engines/
+    ├── knowledge/
+    ├── governance/
+    ├── execution/
+    ├── lifecycle/
+    ├── observability/
+    ├── use-cases/
+    └── assets/diagrams/
+```
 
 ## Final Thought
 
-Most AI systems try to become more intelligent.
+The platform should not reason forever.
 
-This platform tries to become less dependent on intelligence.
-
-Every successful decision should become knowledge.
-
-Every validated piece of knowledge should become a reflex.
-
-Every new reflex permanently reduces the operational cost of AI.
-
-That is the long-term vision behind the AI Operations Platform.
+Every successful decision should become knowledge. Every validated pattern should become either a deterministic Operational Reflex or a governed Predictive Scenario. The result is an operational system that becomes safer, faster, more explainable, and less dependent on expensive reasoning over time.

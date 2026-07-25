@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diagrams/execution-plans.png" width="100%">
+  <img src="../assets/diagrams/execution/execution-plans.png" width="100%">
 </p>
 
 

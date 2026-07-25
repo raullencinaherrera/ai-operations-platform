@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="diagrams/decision-engine.png" width="100%">
+  <img src="../assets/diagrams/engines/reactive-engine.png" width="100%">
 </p>
 
-# Decision Engine
+# Reactive Engine
 
 ## Overview
 

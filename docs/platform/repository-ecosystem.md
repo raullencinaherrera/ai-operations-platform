@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="diagrams/repository-ecosystem.png" width="100%">
+  <img src="../assets/diagrams/platform/repository-ecosystem.png" width="100%">
 </p>
 
 # Repository Ecosystem
